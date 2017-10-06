@@ -5,6 +5,6 @@
   * Content Module
   * Search Module
   * Security Module
-    -Authentication
-    -Checking access
+    * Authentication
+    * Checking access
 * Front-end:
